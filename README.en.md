@@ -4,6 +4,8 @@
 
 [Português](README.md) · [English](README.en.md) · [Español](README.es.md) · [Guide](guia/en/)
 
+[Explainer](https://www.youtube.com/watch?v=I0TbpmQ0bIU) · [Board presentation Short](https://www.youtube.com/shorts/PP434fm0hs0) · [Sales proposal Short](https://www.youtube.com/shorts/VKE6puxoALc) · Portuguese audio
+
 ## What it is
 
 Resultado Primeiro is a kit for anyone who presents reports to senior leadership, leads executive meetings or pitches a proposal. Start with what changed, show the evidence behind your assessment and state the decision you need. Use the templates in any text or slide editor. The examples also show how to present a proposal when the expected benefit is still a target to validate.

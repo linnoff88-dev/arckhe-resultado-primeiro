@@ -4,6 +4,8 @@
 
 [Português](README.md) · [English](README.en.md) · [Español](README.es.md) · [Guía](guia/es/)
 
+[Vídeo explicativo](https://www.youtube.com/watch?v=I0TbpmQ0bIU) · [Short sobre dirección](https://www.youtube.com/shorts/PP434fm0hs0) · [Short sobre ventas](https://www.youtube.com/shorts/VKE6puxoALc) · Audio en portugués
+
 ## Qué es
 
 Resultado Primeiro es un kit para quienes presentan informes a la dirección, lideran reuniones ejecutivas o venden una propuesta. Empieza por explicar qué cambió, muestra la evidencia que respalda tu interpretación y di qué decisión necesitas. Usa las plantillas en cualquier editor de texto o de presentaciones. Los ejemplos también te enseñan a presentar una propuesta cuando el beneficio todavía es una meta por validar.

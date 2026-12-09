@@ -4,6 +4,8 @@
 
 [Português](README.md) · [English](README.en.md) · [Español](README.es.md) · [Guia](guia/)
 
+[Vídeo explicativo](https://www.youtube.com/watch?v=I0TbpmQ0bIU) · [Short sobre diretoria](https://www.youtube.com/shorts/PP434fm0hs0) · [Short sobre vendas](https://www.youtube.com/shorts/VKE6puxoALc) · Áudio em português
+
 ## O que é
 
 Resultado Primeiro é um kit para quem apresenta relatórios à diretoria, lidera reuniões executivas ou vende uma proposta. Você abre com o que mudou, mostra a evidência que sustenta a leitura e diz qual decisão precisa. Use os modelos em qualquer editor de texto ou de slides. Os exemplos ensinam também a apresentar uma proposta quando o benefício ainda é uma meta a validar.
