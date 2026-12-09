@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Resultado Primero — Presentaciones e informes para la dirección</title>
+<meta name="description" content="Muéstrele a la dirección qué cambió y qué hay que decidir. Kit gratuito de informes ejecutivos, diapositivas y propuestas comerciales.">
+<meta property="og:title" content="Resultado Primero — Muéstrele a la dirección qué cambió y qué hay que decidir">
+<meta property="og:description" content="Use la misma ficha para preparar un informe, una presentación o una propuesta comercial.">
+<meta property="og:image" content="https://inematds.github.io/resultado-primeiro/guia/assets/banner-es.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/resultado-primeiro/guia/">
+<link rel="alternate" hreflang="en" href="https://inematds.github.io/resultado-primeiro/guia/en/">
+<link rel="alternate" hreflang="es" href="https://inematds.github.io/resultado-primeiro/guia/es/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
+    --txt:#e9e9ee; --mut:#9a9aa6;
+    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
+    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
+    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    color-scheme:dark;
+  }
+  body.light{
+    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
+    --txt:#1a1a22; --mut:#5b5b68;
+    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
+    --dica:#FEF9C3; --dica-b:#EAB308;
+    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
+    color-scheme:light;
+  }
+  *{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%}
+  @media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+  body{margin:0;background:var(--bg);color:var(--txt);font:400 17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
+  p{margin:0}
+  a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
+  svg{flex:none}
+  code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+  .col{max-width:760px}
+  .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+  /* barra do topo */
+  .topo{border-bottom:1px solid var(--line)}
+  .topo .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;min-height:48px}
+  .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
+  .marca{display:inline-flex;align-items:center;gap:7px}
+  .marca .logo{color:var(--amb-t)}
+  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
+  .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
+  .lang{display:inline-flex;gap:2px}
+  .lang a{color:var(--mut);padding:.35em .55em;border-radius:6px}
+  .lang a.on{color:var(--txt);background:var(--bg2)}
+
+  /* TOPO */
+  .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);grid-template-areas:"top f2" "bot f1";column-gap:44px;row-gap:26px;align-items:start;padding-top:40px;padding-bottom:56px}
+  .h-top{grid-area:top}.h-bot{grid-area:bot;align-self:start}
+  .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
+  .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
+  .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
+  .manchete .l{display:block;text-wrap:balance}
+  .manchete em{font-style:normal;color:var(--amb-t)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
+  .cta{display:flex;flex-wrap:wrap;gap:12px}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
+  body.light a.btn{text-decoration:none}
+  .btn svg{width:18px;height:18px}
+  .btn.ghost{background:transparent;color:var(--txt);border-color:var(--line);font-weight:600}
+  .btn:hover{filter:brightness(1.07)} .btn.ghost:hover{border-color:var(--mut);filter:none}
+  .fatos{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:8px;font-size:.97rem}
+  .fatos li{display:flex;gap:10px;align-items:flex-start}
+  .fatos svg{width:18px;height:18px;margin-top:.22em}
+  .hero .f1,.hero .f2{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 20px 60px rgba(0,0,0,.35);align-self:start}
+  .hero .f2{grid-area:f2}.hero .f1{grid-area:f1}
+  .hero .f1 img,.hero .f2 img{display:block;width:100%;height:auto}
+  .hero .f1 img{aspect-ratio:16/9;object-fit:cover}
+
+  /* seções */
+  section{padding:68px 0;border-top:1px solid var(--line)}
+  h2{font-size:clamp(1.6rem,3.5vw,2.3rem);font-weight:800;text-wrap:balance}
+  .sub{color:var(--mut);margin-top:12px;max-width:40em}
+  .kicker{font:800 clamp(1.35rem,2.6vw,1.75rem)/1.1 Sora,sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--amb-t);margin-bottom:14px;padding-bottom:12px;border-bottom:3px solid var(--fill);display:inline-block}
+  .frase{font-size:clamp(1.1rem,1.6vw,1.25rem);line-height:1.6}
+  .tres-j{margin:16px 0;padding-left:1.2em;display:grid;gap:8px;font-size:1.05rem}
+  .tres-j b{color:var(--amb-t)}
+  .mut{color:var(--mut);font-size:.97rem}
+  .analogia{margin-top:22px;background:var(--dica);border:1px solid var(--line);border-left:4px solid var(--dica-b);border-radius:10px;padding:14px 18px;max-width:52em}
+  .analogia b{font-family:Sora,sans-serif;font-weight:600}
+  .largo{margin:28px 0 0;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+  .largo img{display:block;width:100%;height:auto}
+  .largo.topo-sec{margin:0}
+  .risco{border:0;border-top:1px solid var(--line);margin:44px 0 40px}
+
+  /* o que é: as duas letras */
+  .gemeas{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:22px;max-width:640px}
+  .gemea{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;text-align:center}
+  .gemea.f{border-color:var(--bad);background:var(--badbg)}
+  .gemea .letra{font:700 4.2rem/1.1 "JetBrains Mono",monospace}
+  .gemea .cod{font:700 1rem "JetBrains Mono",monospace;margin-top:6px}
+  .gemea .rot{font:600 .78rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin-top:6px}
+  .gemea.f .rot{color:var(--bad)}
+  .exemplo{display:inline-block;font:700 .72rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;background:var(--fill);color:var(--tinta);border-radius:999px;padding:.25em .7em;margin-left:.4em;vertical-align:middle}
+
+  /* públicos */
+  .publicos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:28px}
+  .pub{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column}
+  .quem-img{width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;display:block}
+  .pub h3{font-size:1.15rem;font-weight:800;margin:16px 18px 8px}
+  .pub p{margin:0 18px;color:var(--mut);font-size:.97rem}
+  .pub .usa{margin:auto 18px 18px;padding-top:12px;color:var(--txt);font-size:.9rem}
+  .pub .usa b{color:var(--amb-t)}
+
+  /* passos */
+  .passos{margin-top:34px;display:grid;gap:16px;max-width:860px}
+  .passo{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px}
+  .passo header{display:flex;align-items:center;gap:14px;margin-bottom:18px}
+  .n{flex:none;width:46px;height:46px;border-radius:12px;background:var(--fill);color:var(--tinta);font:800 1.4rem/46px Sora,sans-serif;text-align:center}
+  .passo h3{font-size:clamp(1.2rem,2.2vw,1.45rem);font-weight:800}
+  .quem{display:grid;grid-template-columns:120px minmax(0,1fr);gap:14px;align-items:start;padding:11px 0;border-top:1px solid var(--line)}
+  .tag{display:inline-block;justify-self:start;margin-top:.15em;font:600 .75rem/1 Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:.5em .65em;border-radius:6px;border:1px solid var(--dash);color:var(--txt);white-space:nowrap}
+  .tag.prog{background:var(--fill);border-color:var(--fill);color:var(--tinta)}
+  .tag.ia{background:var(--txt);border-color:var(--txt);color:var(--bg)}
+  .porque{border-top:1px solid var(--line);padding-top:12px;color:var(--mut);font-size:.97rem}
+  .porque span{font:600 .75rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--txt);margin-right:.6em}
+
+  /* as 3 respostas: faixa com animação à esquerda */
+  .jeitos-l{display:grid;gap:40px;margin-top:32px}
+  .jeito-l{display:grid;grid-template-columns:400px minmax(0,1fr);gap:32px;align-items:start;padding-bottom:40px;border-bottom:1px solid var(--line)}
+  .jl-txt{display:flex;flex-direction:column;gap:12px}
+  .jl-txt .num{font:600 .8rem Sora,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+  .jl-txt h3{font-size:1.5rem;font-weight:800}
+  .jl-txt .bom{font-weight:600}
+  .jl-txt .analogia{margin-top:4px}
+  .chips{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:6px}
+  .chips li{font:600 .78rem Inter,sans-serif;padding:.35em .6em;border-radius:6px;border:1px solid var(--dash)}
+  .scan{background:var(--bg2);border:1px solid var(--line);border-radius:16px;padding:12px 14px 16px}
+  .scan .ctl{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px;font:600 .78rem Sora,sans-serif;color:var(--mut)}
+  .scan .ctl button{background:transparent;border:1px solid var(--line);color:var(--txt);border-radius:8px;padding:.25em .7em;font:600 .78rem Sora,sans-serif;cursor:pointer}
+  .scan .lbl{font:600 .72rem Sora,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin:10px 0 6px}
+  .letras{display:flex;flex-wrap:wrap;gap:3px}
+  .lt{position:relative;display:flex;flex-direction:column;align-items:center;min-width:26px}
+  .lt .c{display:block;width:100%;text-align:center;font:700 1.35rem/1.6 "JetBrains Mono",monospace;border:1px solid var(--line);border-radius:6px;background:var(--card);transition:background .25s,border-color .25s,color .25s}
+  .lt .r{font:600 .62rem/1.2 Sora,sans-serif;color:var(--bad);margin-top:4px;min-height:1.6em;text-align:center;opacity:0;transition:opacity .25s;white-space:nowrap}
+  .lt.cur .c{border-color:var(--amb)}
+  .lt.ok .c{color:var(--txt)}
+  .lt.imp .c{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+  .lt.imp .r{opacity:1}
+  .lt.esp .c{border-color:var(--amb);border-style:dashed}
+  .lt.esp .r{opacity:1;color:var(--mut)}
+  .verdade{font:700 1.05rem "JetBrains Mono",monospace;min-height:1.6em;overflow-wrap:anywhere;opacity:0;transition:opacity .3s}
+  .veredito{margin-top:12px;border-radius:10px;padding:10px 12px;font:700 .95rem Sora,sans-serif;opacity:0;transition:opacity .3s;border:1px solid var(--line)}
+  .veredito.s{background:var(--badbg);border-color:var(--bad);color:var(--bad)}
+  .veredito.a{border-color:var(--amb);border-style:dashed}
+  .veredito.k{border-color:var(--ok);color:var(--ok)}
+  .scan.fim .verdade,.scan.fim .veredito{opacity:1}
+  .tabela-wrap{overflow-x:auto;margin-top:48px;border:1px solid var(--line);border-radius:14px}
+  .tabela{border-collapse:collapse;width:100%;min-width:620px;font-size:.95rem}
+  .tabela th,.tabela td{padding:12px 14px;border-top:1px solid var(--line);text-align:left;vertical-align:top}
+  .tabela thead th{border-top:none;font:800 .95rem Sora,sans-serif;background:var(--bg2)}
+  .tabela tbody th{font-weight:600;white-space:nowrap}
+
+  /* questões */
+  .questao{margin-top:36px;padding-top:28px;border-top:1px dashed var(--line)}
+  .questao:first-of-type{border-top:none;padding-top:0}
+  .q-tit{display:flex;align-items:center;gap:14px;font-size:clamp(1.3rem,2.6vw,1.7rem);font-weight:800}
+  .q-tit span{flex:none;width:42px;height:42px;border-radius:12px;background:var(--fill);color:var(--tinta);display:grid;place-items:center;font-size:1.2rem}
+  .duas{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:24px}
+  .bloco{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;min-width:0}
+  .bloco h3{font-size:1.15rem;font-weight:800;margin-bottom:8px}
+  .bloco p + p{margin-top:12px}
+  .medido{border-left:3px solid var(--fill);padding-left:12px;font-weight:500}
+  .msgs{display:grid;gap:10px;margin-top:6px}
+  .msg{background:#1f2c33;color:#e9edef;border-radius:14px 14px 14px 4px;padding:12px 14px;font-size:.97rem;max-width:30em}
+  .msg u{color:#53bdeb;text-decoration:underline}
+  .lista{list-style:none;margin:0;padding:0}
+  .lista li{display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line)}
+  .lista li:first-child{border-top:none}
+  .lista svg{width:18px;height:18px;margin-top:.28em;color:var(--mut)}
+  .lista.sim svg{color:var(--txt)}
+  .lista strong{font-weight:600;display:block}
+  .lista span{color:var(--mut);font-size:.97rem}
+
+  /* começar */
+  .tres{list-style:none;counter-reset:c;margin:28px 0 0;padding:0;display:grid;gap:12px}
+  .tres li{counter-increment:c;display:grid;grid-template-columns:34px minmax(0,1fr);gap:14px;align-items:start}
+  .tres li::before{content:counter(c);width:34px;height:34px;border-radius:10px;border:1px solid var(--dash);font:800 1rem/32px Sora,sans-serif;text-align:center}
+  .tres p{padding-top:.2em}
+  .pedido{margin-top:26px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:var(--card)}
+  .pedido-barra{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 16px;padding:12px 14px 12px 18px;border-bottom:1px solid var(--line)}
+  .pedido-barra p{font-size:.95rem;color:var(--mut)}
+  .pedido-barra .btn{min-height:44px;padding:.5em 1.05em}
+  .pedido pre{margin:0;padding:18px;font:400 .9rem/1.65 ui-monospace,"SF Mono",Menlo,Consolas,monospace;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--txt)}
+  .cartoes3{display:grid;grid-template-columns:1fr;gap:12px;margin-top:22px}
+  .cartoes3 h3{font-size:1.05rem;margin-bottom:6px}
+
+  /* vídeos */
+  .video16{margin-top:26px;position:relative;aspect-ratio:16/9;border-radius:16px;overflow:hidden;border:1px solid var(--line);background:#000;max-width:860px}
+  .video16 iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  .videos{display:grid;grid-template-columns:repeat(2,minmax(0,260px));gap:16px;margin-top:26px}
+  .short{margin:0}
+  .short a{position:relative;display:block;aspect-ratio:9/16;border-radius:14px;overflow:hidden;border:1px solid var(--line);background:var(--bg2)}
+  .short img{width:100%;height:100%;object-fit:cover;display:block}
+  .short .play{position:absolute;inset:0;margin:auto;width:64px;height:64px;border-radius:50%;background:var(--fill);color:var(--tinta);display:grid;place-items:center;font-size:1.4rem}
+  .short figcaption{margin-top:10px;font:600 .95rem Sora,sans-serif}
+
+  /* medido */
+  .numeros{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:26px}
+  .numero{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column;gap:8px}
+  .numero b{font:800 2.1rem/1 Sora,sans-serif;color:var(--amb-t)}
+  .numero span{color:var(--mut);font-size:.93rem}
+
+  /* perguntas */
+  .faq{margin-top:26px;border-top:1px solid var(--line)}
+  .faq details{border-bottom:1px solid var(--line)}
+  .faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:17px 2px;font:600 1.05rem/1.35 Sora,sans-serif}
+  .faq summary::-webkit-details-marker{display:none}
+  .faq summary::after{content:"+";flex:none;font:400 1.5rem/1 Inter,sans-serif;color:var(--mut)}
+  .faq details[open] summary::after{content:"\2212"}
+  .faq details p{padding:0 2px 18px;color:var(--mut);max-width:42em}
+
+  .fecho{text-align:center}
+  .fecho h2{max-width:20em;margin:0 auto}
+  .fecho p{margin:16px auto 0;max-width:30em;font-size:1.1rem}
+  .fecho .cta{justify-content:center;margin-top:22px}
+  .tresv{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 20px;margin-top:20px;font-size:.95rem}
+
+  footer{border-top:1px solid var(--line);padding:30px 0 44px;color:var(--mut);font-size:.9rem}
+  footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
+  footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
+  footer a{color:var(--mut)}
+  footer a.inema{color:var(--sky)}
+  .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
+
+  @media (max-width:900px){
+    .hero .wrap{grid-template-columns:1fr;grid-template-areas:"top" "bot" "f2" "f1";gap:28px;padding-top:34px;padding-bottom:48px}
+    .publicos{grid-template-columns:1fr}
+    .jeito-l{grid-template-columns:1fr}
+    .duas{grid-template-columns:1fr}
+    .numeros{grid-template-columns:1fr 1fr}
+    .menu{display:none}
+    section{padding:52px 0}
+  }
+  @media (max-width:480px){
+    .wrap{padding:0 16px}
+    .manchete{font-size:clamp(1.6rem,6.4vw,2.2rem)}
+    .cta .btn{flex:1 1 auto}
+    .passo,.bloco{padding:18px}
+    .quem{grid-template-columns:1fr;gap:7px}
+    .n{width:40px;height:40px;line-height:40px;font-size:1.2rem}
+    .videos{grid-template-columns:1fr 1fr;gap:12px}
+    .numeros{grid-template-columns:1fr}
+    .pedido-barra .btn{width:100%}
+    .gemea .letra{font-size:3.2rem}
+    .lt{min-width:22px}
+    .lt .c{font-size:1.1rem}
+  }
+  @media (max-width:640px){
+    .tabela-wrap{position:relative;background:linear-gradient(to left,rgba(250,204,21,.18),transparent 28px) right/28px 100% no-repeat}
+    .tabela-wrap::before{content:"\2194";position:sticky;left:0;display:block;text-align:right;padding:6px 10px 0;color:var(--amb-t);font:700 1rem Sora,sans-serif}
+  }
+
+
+  .rot{display:inline-block;margin-bottom:12px;padding-bottom:5px;border-bottom:2px solid var(--fill);color:var(--amb-t);font:800 .88rem Sora,sans-serif;text-transform:uppercase;letter-spacing:.08em}
+  .amostra{border:1px solid var(--line);border-radius:14px;background:var(--card);padding:20px}
+  .amostra strong{display:block;font:800 1.4rem/1.2 Sora,sans-serif;margin:5px 0 12px}
+  .amostra small{color:var(--mut);font-size:.9rem}
+  .secao-grade{display:block;width:100%;height:auto;border-radius:16px;margin:24px 0 32px}
+  .aviso{margin-top:12px;color:var(--mut)}
+  .fatos li::before{content:"✓";color:var(--amb-t);font-weight:800}
+</style>
+</head>
+<body><div class="topo"><div class="wrap">
+  <span class="marca"><a class="logo" href="#top">Resultado Primero</a><span class="sep" aria-hidden="true">|</span><a class="inema" href="https://inema.club">INEMA.CLUB</a><span class="sep" aria-hidden="true">·</span><a class="pro" href="https://inema.pro">PRO</a></span>
+  <nav class="menu" aria-label="Secciones"><a href="#jeitos">Modelos</a><a href="#importantes">Casos</a><a href="#comecar">En la práctica</a></nav>
+  <span class="lang" aria-label="Idioma"><a href="../">PT</a><a href="../en/">EN</a><a class="on" href="./" aria-current="true">ES</a></span>
+</div></div>
+
+<header class="hero" id="top"><div class="wrap">
+  <div class="h-top">
+    <h1><span class="marcao"><span class="nm">Resultado Primero</span><span class="esp">Presentaciones e informes</span></span>
+      <span class="manchete"><span class="l">Muestre qué cambió.</span> <span class="l">Presente la evidencia.</span> <span class="l"><em>Pida una decisión.</em></span></span></h1>
+    <p class="lead">En una reunión con la dirección, cada minuto cuenta. Empiece por el resultado y por lo que quiere que se decida. Use la misma ficha para crear un informe de una página, una presentación o una propuesta comercial.</p>
+  </div>
+  <figure class="f2"><img src="../assets/banner-es.jpg" alt="Resultado Primero" width="1400" height="788"></figure>
+  <div class="h-bot">
+    <div class="cta"><a class="btn" href="#comecar">Copiar la instrucción y empezar</a><a class="btn ghost" href="#importantes">Ver los ejemplos</a></div>
+    <ul class="fatos"><li>Kit gratuito.</li><li>Funciona con el editor que ya usa.</li><li>Dos casos simulados para practicar.</li></ul>
+  </div>
+  <figure class="f1"><img src="../assets/hero.jpg" alt="Una gerente entrega a la dirección un informe de una página" width="960" height="720"></figure>
+</div></header>
+
+<main>
+<section id="resumo"><div class="wrap">
+  <p class="rot">En una frase</p><h2>Una apertura que prepara la decisión</h2>
+  <p class="sub col"><strong>Su público entiende qué cambió desde el inicio.</strong> Resultado Primero es un kit para quienes rinden cuentas, solicitan una inversión o preparan una propuesta. La ficha reúne la información que se usará en el informe, en las diapositivas o en la conversación. Puede llenarla a mano o usar la instrucción preparada para generar un borrador con IA.</p>
+</div></section>
+
+<section id="quem"><div class="wrap">
+  <p class="rot">Para quién</p><h2>Úselo en su próxima conversación de trabajo</h2>
+  <div class="publicos">
+    <article class="pub"><img class="quem-img" src="../assets/quem-gestao.jpg" alt="Una persona revisa los datos de un informe" loading="lazy"><h3>Usted rinde cuentas a la dirección</h3><p>Muestre el resultado frente a la meta, la salvedad que importa y la decisión que debe tomarse en la reunión.</p><p class="usa"><b>Use</b> el informe o las diapositivas.</p></article>
+    <article class="pub"><img class="quem-img" src="../assets/quem-vendas.jpg" alt="Un consultor presenta una propuesta a un cliente" loading="lazy"><h3>Usted presenta una propuesta</h3><p>Empiece por el resultado que el cliente quiere alcanzar. Muestre qué entregará el piloto, qué medirá y cuánto costará.</p><p class="usa"><b>Use</b> la propuesta comercial.</p></article>
+  </div>
+</div></section>
+
+<section id="passos"><div class="wrap">
+  <p class="rot">Cómo funciona</p><h2>De las notas a la solicitud</h2>
+  <img class="secao-grade" src="../assets/banner-grade-es.jpg" alt="Resultado, impacto, evidencia, riesgo, decisión y siguiente paso" loading="lazy" width="1400" height="788">
+  <hr>
+  <div class="passos">
+    <article class="passo"><header><span class="n">1</span><h3>Defina la decisión</h3></header><div class="quem"><span class="tag">Usted</span><p>Escriba quién decide y qué se solicita. Por ejemplo, aprobar la ampliación de un piloto.</p></div><p class="porque"><span>Por qué</span> La solicitud orienta la selección de los datos.</p></article>
+    <article class="passo"><header><span class="n">2</span><h3>Verifique el resultado</h3></header><div class="quem"><span class="tag">Usted</span><p>Registre el indicador con la comparación, la fuente y el período. Identifique la meta o la proyección como tal.</p></div><p class="porque"><span>Por qué</span> Quien decide necesita conocer el alcance de la evidencia.</p></article>
+    <article class="passo"><header><span class="n">3</span><h3>Prepare la apertura y el siguiente paso</h3></header><div class="quem"><span class="tag">Usted</span><p>Empiece con el resultado, el impacto y la solicitud. Incluya ahí mismo cualquier salvedad que pueda cambiar la decisión.</p></div><p class="porque"><span>Por qué</span> La primera pantalla orienta la conversación, incluso si el tiempo se acaba antes de lo previsto.</p></article>
+  </div>
+</div></section>
+
+<section id="jeitos"><div class="wrap">
+  <p class="rot">Tres formatos</p><h2>Elija cómo presentar</h2>
+  <div class="jeitos-l">
+    <article class="jeito-l"><div class="amostra"><small>Informe • Ejemplo simulado</small><strong>El tiempo de respuesta bajó de 10 h a 7 h</strong><p>Solicitud de R$ 12 mil para ampliar la prueba.</p></div><div class="jl-txt"><h3>Informe de una página</h3><p>Envíe el resultado, la comparación y la recomendación en un documento que se pueda leer antes de la reunión.</p><p><a href="https://github.com/inematds/resultado-primeiro/blob/main/kit/relatorio.md">Abrir el modelo</a></p></div></article>
+    <article class="jeito-l"><div class="amostra"><small>Diapositiva inicial • Ejemplo simulado</small><strong>Llegamos a 7 h. La meta es de 6 h.</strong><p>El piloto inicial abarcó un equipo.</p></div><div class="jl-txt"><h3>Presentación de cinco diapositivas</h3><p>Empiece con la solicitud. Use las siguientes diapositivas para explicar la comparación, la salvedad, las opciones y el seguimiento.</p><p><a href="https://github.com/inematds/resultado-primeiro/blob/main/kit/slides.md">Abrir el guion de las diapositivas</a></p></div></article>
+    <article class="jeito-l"><div class="amostra"><small>Propuesta • Ejemplo simulado</small><strong>48 h hoy. 24 h como meta.</strong><p>Piloto de cuatro semanas para verificar cuánto trabajo hay que repetir.</p></div><div class="jl-txt"><h3>Propuesta comercial</h3><p>Empiece por el objetivo del comprador y proponga cómo medir el efecto. Deje claros el plazo, el costo y las condiciones de aprobación.</p><p><a href="https://github.com/inematds/resultado-primeiro/blob/main/kit/proposta.md">Abrir el modelo de propuesta</a></p></div></article>
+  </div>
+  <div class="tabela-wrap" tabindex="0"><table class="tabela"><thead><tr><th scope="col">Formato</th><th scope="col">Cuándo usarlo</th><th scope="col">Qué va primero</th></tr></thead><tbody>
+    <tr><th scope="row">Informe</th><td>Lectura antes de la reunión</td><td>Resultado y solicitud</td></tr>
+    <tr><th scope="row">Diapositivas</th><td>Conversación durante la reunión</td><td>Resultado y decisión en una pantalla</td></tr>
+    <tr><th scope="row">Propuesta</th><td>Conversación con un comprador</td><td>Objetivo del cliente y cómo comprobar si se cumple</td></tr>
+  </tbody></table></div>
+</div></section>
+
+<section id="importantes"><div class="wrap">
+  <p class="rot">Cuestiones importantes</p><h2>¿Qué presentar si todavía hay dudas?</h2>
+  <article class="questao"><h3 class="q-tit"><span>1</span>El piloto mostró una mejora, pero quedó por debajo de la meta</h3><div class="duas">
+    <div class="bloco"><h3>Apertura reescrita</h3><p>“El tiempo de respuesta bajó de 10 a 7 horas en el piloto. La meta es de 6. Solicito R$ 12 mil para hacer la prueba en dos equipos más.”</p></div>
+    <div class="bloco"><h3>Qué incluir</h3><p>Indique los meses que comparó, la muestra y la posibilidad de que haya cambiado el tipo de solicitudes recibidas. <a href="https://github.com/inematds/resultado-primeiro/blob/main/exemplos/diretoria.md">Lea el caso simulado de una reunión con la dirección.</a></p></div>
+  </div></article>
+  <article class="questao"><h3 class="q-tit"><span>2</span>El beneficio comercial todavía es una meta</h3><div class="duas">
+    <div class="bloco"><h3>Apertura reescrita</h3><p>“Su equipo tarda 48 horas en enviar una cotización. Propongo una prueba de cuatro semanas para evaluar si podemos alcanzar la meta de 24 horas.”</p></div>
+    <div class="bloco"><h3>Qué incluir</h3><p>Acuerde cómo medir el tiempo y cuánto trabajo hay que repetir. Defina quién decide si vale la pena ampliar la prueba. <a href="https://github.com/inematds/resultado-primeiro/blob/main/exemplos/venda.md">Lea el caso simulado de venta.</a></p></div>
+  </div></article>
+</div></section>
+
+<section id="precisa"><div class="wrap">
+  <p class="rot">Antes de empezar</p><h2>Sepa qué puede respaldar</h2>
+  <div class="duas"><article class="bloco"><h3>Reúna sus fuentes</h3><p>Tenga a mano la base de comparación, las fechas, la meta y el origen de los datos. Use materiales autorizados para el público de la presentación.</p></article>
+  <article class="bloco"><h3>Indique qué es incierto</h3><p>Si la evidencia proviene de un piloto o si la mejora es una proyección, dígalo en la apertura cuando afecte la aprobación.</p></article></div>
+</div></section>
+
+<section id="comecar"><div class="wrap">
+  <p class="rot">En la práctica</p><h2>Organice su próxima presentación</h2>
+  <ol class="tres"><li><p>Abra la <a href="https://github.com/inematds/resultado-primeiro/blob/main/kit/ficha.md">ficha de preparación</a> e indique quién debe decidir qué.</p></li><li><p>Elija el formato y complételo con los datos que puede mostrar.</p></li><li><p>Léale solo la apertura a otra persona y pídale que repita el resultado y la solicitud.</p></li></ol>
+  <div class="pedido"><div class="pedido-barra"><p>¿Prefiere empezar con un borrador hecho con IA?</p><button type="button" class="btn" id="copiar" data-ok="Copiado" data-erro="Seleccione y copie la instrucción">Copiar la instrucción</button></div>
+  <pre id="pedido-texto">Organiza mis notas con el método Resultado Primero. Pregúntame quién recibirá el material, qué decisión está en juego y si necesito un informe, diapositivas o una propuesta.
+
+Empieza con el resultado observado, el impacto y la solicitud. Indica el período, la comparación, el alcance, la fuente y la salvedad que pueda cambiar la decisión. Distingue entre metas, hechos y estimaciones. Si falta algún dato, márcalo como pendiente de confirmación. Si todavía no hay un resultado, empieza con la propuesta y lo que hay que medir.
+
+Usa solo el material que yo autorice. Entrega la apertura, un borrador en el formato elegido y las tres preguntas cuyas respuestas más podrían cambiar la decisión.</pre></div>
+  <div class="cartoes3"><article class="bloco"><h3>Explore los modelos</h3><p><a href="https://github.com/inematds/resultado-primeiro/blob/main/README.es.md#kit">Vea el kit completo</a> y la <a href="https://github.com/inematds/resultado-primeiro/blob/main/kit/checklist.md">lista de verificación para la revisión</a>.</p></article><article class="bloco"><h3>Establezca un proceso recurrente</h3><p><a href="https://github.com/inematds/resultado-primeiro/blob/main/PLAYBOOK.md">Abra el manual de implementación</a> para preparar, revisar y dar seguimiento a las decisiones en equipo.</p></article></div>
+</div></section>
+
+<section id="video"><div class="wrap"><p class="rot">Videos</p><h2>Resultado Primero en acción</h2><!-- VIDEO: aquí va el video explicativo del proyecto cuando se publique --><p class="aviso">Mientras se prepara el video, consulte los <a href="#importantes">casos comentados</a>.</p></div></section>
+
+<section id="prova"><div class="wrap"><p class="rot">Verificación</p><h2>Revise los cálculos de los ejemplos</h2><p class="sub col">Pasar de 10 a 7 horas equivale a una reducción del 30%. En la propuesta comercial, 48 horas es el punto de partida del ejemplo y 24 horas es la meta del piloto. Son cifras simuladas para practicar la presentación y no estiman la mejora que se obtendría con el kit.</p></div></section>
+
+<section id="perguntas"><div class="wrap">
+  <p class="rot">Preguntas</p><h2>Dudas al usar el kit por primera vez</h2>
+  <div class="faq">
+    <details><summary>¿Necesito usar IA?</summary><p>Puede llenar los modelos a mano. La instrucción preparada sirve para hacer una primera versión con sus notas.</p></details>
+    <details><summary>¿Y si solo es una actualización?</summary><p>Empiece con el resultado observado. Indique qué conviene seguir de cerca y cuándo estará lista la próxima actualización.</p></details>
+    <details><summary>¿Qué va en el anexo?</summary><p>La metodología, las series de datos y el detalle de los cálculos. Si una salvedad cambia el sentido del resultado, inclúyala junto a la solicitud.</p></details>
+    <details><summary>¿Puedo usarlo con mi equipo de ventas?</summary><p>Sí. Acuerde con el cliente el objetivo, la inversión, el plazo y la métrica. Use el piloto para probar si se puede alcanzar una meta cuando el efecto todavía es incierto.</p></details>
+  </div>
+</div></section>
+
+<section class="fecho"><div class="wrap"><h2>¿Qué decisión debería facilitar su primera diapositiva?</h2><p>El kit está gratis en inema.club, directamente en internet.</p><div class="cta"><a class="btn" href="#comecar">Empezar con la ficha</a></div></div></section>
+</main>
+<footer><div class="wrap"><nav aria-label="Enlaces del proyecto"><a class="inema" href="https://inema.club">INEMA.CLUB</a><a href="https://github.com/inematds/resultado-primeiro">Repositorio</a><a href="https://github.com/inematds/resultado-primeiro/blob/main/README.es.md#hoja-de-ruta">Hoja de ruta</a><a href="https://github.com/inematds/resultado-primeiro/blob/main/PLAYBOOK.md">Manual de implementación</a></nav><button class="tema" type="button" data-bright="Tema claro" data-dark="Tema oscuro" id="tema">Tema claro</button></div></footer>
+<script>
+const theme = document.getElementById('tema');
+function setTheme(light) {
+  document.body.classList.toggle('light', light);
+  theme.textContent = light ? theme.dataset.dark : theme.dataset.bright;
+}
+try { setTheme(localStorage.getItem('resultado-primeiro-theme') === 'light'); } catch { setTheme(false); }
+theme.addEventListener('click', () => {
+  const light = !document.body.classList.contains('light');
+  setTheme(light);
+  try { localStorage.setItem('resultado-primeiro-theme', light ? 'light' : 'dark'); } catch {}
+});
+const copy = document.getElementById('copiar');
+const copyLabel = copy.textContent;
+copy.addEventListener('click', async () => {
+  const prompt = document.getElementById('pedido-texto');
+  try {
+    await navigator.clipboard.writeText(prompt.textContent);
+    copy.textContent = copy.dataset.ok;
+  } catch {
+    const range = document.createRange();
+    range.selectNodeContents(prompt);
+    const selection = window.getSelection();
+    selection.removeAllRanges();
+    selection.addRange(range);
+    let copied = false;
+    try { copied = document.execCommand('copy'); } catch {}
+    copy.textContent = copied ? copy.dataset.ok : copy.dataset.erro;
+  }
+  setTimeout(() => { copy.textContent = copyLabel; }, 2500);
+});
+</script>
+</body>
+</html>
