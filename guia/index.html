@@ -1,16 +1,17 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Resultado Primeiro — Apresentações e relatórios para diretoria</title>
 <meta name="description" content="Mostre à diretoria o que mudou e o que precisa ser decidido. Kit gratuito de relatórios executivos, slides e propostas comerciais.">
 <meta property="og:title" content="Resultado Primeiro — Mostre à diretoria o que mudou e o que precisa ser decidido">
 <meta property="og:description" content="Use a mesma ficha para preparar um relatório, uma apresentação ou uma proposta comercial.">
-<meta property="og:image" content="https://inematds.github.io/resultado-primeiro/guia/assets/banner.jpg">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/resultado-primeiro/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/resultado-primeiro/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/resultado-primeiro/guia/es/">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-resultado-primeiro/guia/assets/banner.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-resultado-primeiro/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-resultado-primeiro/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-resultado-primeiro/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
@@ -18,18 +19,18 @@
   :root{
     --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
     --txt:#e9e9ee; --mut:#9a9aa6;
-    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
-    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
-    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
-    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    --fill:#6C67BD; --tinta:#0a0a14; --amb-t:#6C67BD; --amb:#6C67BD;
+    --link:#6C67BD; --foco:#6C67BD; --dica:#16161e; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#6C67BD;
     color-scheme:dark;
   }
   body.light{
     --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
     --txt:#1a1a22; --mut:#5b5b68;
-    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
-    --dica:#FEF9C3; --dica-b:#EAB308;
-    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --amb-t:#1a1a22; --amb:#6C67BD; --link:#6C67BD; --foco:#1a1a22;
+    --dica:#6C67BD; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#b45309; --azul:#0b63c4;
     --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
     color-scheme:light;
   }
@@ -40,7 +41,7 @@
   h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
   p{margin:0}
   a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light a{text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
   svg{flex:none}
   code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
@@ -54,7 +55,7 @@
   .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
   .marca{display:inline-flex;align-items:center;gap:7px}
   .marca .logo{color:var(--amb-t)}
-  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .marca .arckhe{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
   .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
   .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
   .lang{display:inline-flex;gap:2px}
@@ -67,11 +68,11 @@
   .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
   .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
   .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
-  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .2em}
   .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
   .manchete .l{display:block;text-wrap:balance}
   .manchete em{font-style:normal;color:var(--amb-t)}
-  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#6C67BD 62%)}
   .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
   .cta{display:flex;flex-wrap:wrap;gap:12px}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
@@ -240,7 +241,7 @@
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
   footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
   footer a{color:var(--mut)}
-  footer a.inema{color:var(--sky)}
+  footer a.arckhe{color:var(--sky)}
   .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
 
   @media (max-width:900px){
@@ -283,7 +284,7 @@
 </head>
 <body>
 <div class="topo"><div class="wrap">
-  <span class="marca"><a class="logo" href="#top">Resultado Primeiro</a><span class="sep" aria-hidden="true">|</span><a class="inema" href="https://inema.club">INEMA.CLUB</a><span class="sep" aria-hidden="true">·</span><a class="pro" href="https://inema.pro">PRO</a></span>
+  <span class="marca"><a class="logo" href="#top">Resultado Primeiro</a><span class="sep" aria-hidden="true">|</span><a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-resultado-primeiro">ARCKHÉ AI</a><span class="sep" aria-hidden="true">·</span></span>
   <nav class="menu" aria-label="Seções"><a href="#jeitos">Modelos</a><a href="#importantes">Casos</a><a href="#comecar">Na prática</a><a href="#video">Vídeos</a></nav>
   <span class="lang" aria-label="Idioma"><a class="on" href="./" aria-current="true">PT</a><a href="en/">EN</a><a href="es/">ES</a></span>
 </div></div>
@@ -330,9 +331,9 @@
 <section id="jeitos"><div class="wrap">
   <p class="rot">Três formatos</p><h2>Escolha como apresentar</h2>
   <div class="jeitos-l">
-    <article class="jeito-l"><div class="amostra"><small>Relatório • Exemplo simulado</small><strong>Tempo de resposta de 10 h para 7 h</strong><p>Pedido de R$ 12 mil para ampliar o teste.</p></div><div class="jl-txt"><h3>Relatório de uma página</h3><p>Envie o resultado, a comparação e a recomendação em uma peça que a pessoa consiga ler antes da reunião.</p><p><a href="https://github.com/inematds/resultado-primeiro/blob/main/kit/relatorio.md">Abrir o modelo</a></p></div></article>
-    <article class="jeito-l"><div class="amostra"><small>Slide de abertura • Exemplo simulado</small><strong>Atingimos 7 h. A meta é 6 h.</strong><p>O piloto inicial cobriu uma equipe.</p></div><div class="jl-txt"><h3>Apresentação de cinco slides</h3><p>Abra com o pedido. Use os slides seguintes para explicar a comparação, a ressalva, as opções e o acompanhamento.</p><p><a href="https://github.com/inematds/resultado-primeiro/blob/main/kit/slides.md">Abrir o roteiro de slides</a></p></div></article>
-    <article class="jeito-l"><div class="amostra"><small>Proposta • Exemplo simulado</small><strong>48 h hoje. 24 h como meta.</strong><p>Piloto de quatro semanas com verificação de retrabalho.</p></div><div class="jl-txt"><h3>Proposta comercial</h3><p>Comece com o objetivo do comprador e proponha como medir o efeito. Deixe claros prazo, custo e condições de aprovação.</p><p><a href="https://github.com/inematds/resultado-primeiro/blob/main/kit/proposta.md">Abrir o modelo de proposta</a></p></div></article>
+    <article class="jeito-l"><div class="amostra"><small>Relatório • Exemplo simulado</small><strong>Tempo de resposta de 10 h para 7 h</strong><p>Pedido de R$ 12 mil para ampliar o teste.</p></div><div class="jl-txt"><h3>Relatório de uma página</h3><p>Envie o resultado, a comparação e a recomendação em uma peça que a pessoa consiga ler antes da reunião.</p><p><a href="https://github.com/linnoff88-dev/arckhe-resultado-primeiro/blob/main/kit/relatorio.md">Abrir o modelo</a></p></div></article>
+    <article class="jeito-l"><div class="amostra"><small>Slide de abertura • Exemplo simulado</small><strong>Atingimos 7 h. A meta é 6 h.</strong><p>O piloto inicial cobriu uma equipe.</p></div><div class="jl-txt"><h3>Apresentação de cinco slides</h3><p>Abra com o pedido. Use os slides seguintes para explicar a comparação, a ressalva, as opções e o acompanhamento.</p><p><a href="https://github.com/linnoff88-dev/arckhe-resultado-primeiro/blob/main/kit/slides.md">Abrir o roteiro de slides</a></p></div></article>
+    <article class="jeito-l"><div class="amostra"><small>Proposta • Exemplo simulado</small><strong>48 h hoje. 24 h como meta.</strong><p>Piloto de quatro semanas com verificação de retrabalho.</p></div><div class="jl-txt"><h3>Proposta comercial</h3><p>Comece com o objetivo do comprador e proponha como medir o efeito. Deixe claros prazo, custo e condições de aprovação.</p><p><a href="https://github.com/linnoff88-dev/arckhe-resultado-primeiro/blob/main/kit/proposta.md">Abrir o modelo de proposta</a></p></div></article>
   </div>
   <div class="tabela-wrap" tabindex="0"><table class="tabela"><thead><tr><th scope="col">Peça</th><th scope="col">Quando usar</th><th scope="col">O que vem primeiro</th></tr></thead><tbody>
     <tr><th scope="row">Relatório</th><td>Leitura antes da reunião</td><td>Resultado e pedido</td></tr>
@@ -345,11 +346,11 @@
   <p class="rot">Questões importantes</p><h2>Como fica quando ainda há dúvida?</h2>
   <article class="questao"><h3 class="q-tit"><span>1</span>O piloto melhorou, mas não bateu a meta</h3><div class="duas">
     <div class="bloco"><h3>Abertura reescrita</h3><p>“O tempo de resposta caiu de 10 para 7 horas no piloto. A meta é 6. Peço R$ 12 mil para testar em mais duas equipes.”</p></div>
-    <div class="bloco"><h3>O que vai junto</h3><p>Informe os meses da comparação, a amostra e a possibilidade de mudança no perfil dos chamados. <a href="https://github.com/inematds/resultado-primeiro/blob/main/exemplos/diretoria.md">Leia o caso simulado de diretoria.</a></p></div>
+    <div class="bloco"><h3>O que vai junto</h3><p>Informe os meses da comparação, a amostra e a possibilidade de mudança no perfil dos chamados. <a href="https://github.com/linnoff88-dev/arckhe-resultado-primeiro/blob/main/exemplos/diretoria.md">Leia o caso simulado de diretoria.</a></p></div>
   </div></article>
   <article class="questao"><h3 class="q-tit"><span>2</span>O benefício comercial ainda é uma meta</h3><div class="duas">
     <div class="bloco"><h3>Abertura reescrita</h3><p>“Seu time leva 48 horas para enviar um orçamento. Proponho um teste de quatro semanas para avaliar a meta de 24 horas.”</p></div>
-    <div class="bloco"><h3>O que vai junto</h3><p>Combine como medir o tempo e o retrabalho. Defina quem decide se vale a pena ampliar. <a href="https://github.com/inematds/resultado-primeiro/blob/main/exemplos/venda.md">Leia o caso simulado de venda.</a></p></div>
+    <div class="bloco"><h3>O que vai junto</h3><p>Combine como medir o tempo e o retrabalho. Defina quem decide se vale a pena ampliar. <a href="https://github.com/linnoff88-dev/arckhe-resultado-primeiro/blob/main/exemplos/venda.md">Leia o caso simulado de venda.</a></p></div>
   </div></article>
 </div></section>
 
@@ -361,14 +362,14 @@
 
 <section id="comecar"><div class="wrap">
   <p class="rot">Na prática</p><h2>Organize a próxima apresentação</h2>
-  <ol class="tres"><li><p>Abra a <a href="https://github.com/inematds/resultado-primeiro/blob/main/kit/ficha.md">ficha de preparação</a> e diga quem precisa decidir o quê.</p></li><li><p>Escolha o formato e preencha com os dados que você pode mostrar.</p></li><li><p>Leia só a abertura para outra pessoa e peça que ela repita o resultado e o pedido.</p></li></ol>
+  <ol class="tres"><li><p>Abra a <a href="https://github.com/linnoff88-dev/arckhe-resultado-primeiro/blob/main/kit/ficha.md">ficha de preparação</a> e diga quem precisa decidir o quê.</p></li><li><p>Escolha o formato e preencha com os dados que você pode mostrar.</p></li><li><p>Leia só a abertura para outra pessoa e peça que ela repita o resultado e o pedido.</p></li></ol>
   <div class="pedido"><div class="pedido-barra"><p>Prefere partir de um rascunho com IA?</p><button type="button" class="btn" id="copiar" data-ok="Copiado" data-erro="Selecione e copie o pedido">Copiar o pedido</button></div>
   <pre id="pedido-texto">Organize minhas anotações pelo método Resultado Primeiro. Pergunte quem recebe a peça, qual decisão está em jogo e se preciso de um relatório, slides ou proposta.
 
 Abra com resultado observado, impacto e pedido. Mostre período, comparação, escopo, fonte e a ressalva que muda a decisão. Separe metas, fatos e estimativas. Se faltar dado, marque como a confirmar. Se ainda não houver resultado, abra com a proposta e o que precisa ser medido.
 
 Use apenas o material que eu autorizar. Entregue a abertura, um rascunho no formato escolhido e as três perguntas que mais mudariam a decisão.</pre></div>
-  <div class="cartoes3"><article class="bloco"><h3>Explore os modelos</h3><p><a href="https://github.com/inematds/resultado-primeiro/blob/main/README.md#kit">Veja o kit completo</a> e o <a href="https://github.com/inematds/resultado-primeiro/blob/main/kit/checklist.md">checklist de revisão</a>.</p></article><article class="bloco"><h3>Monte um processo recorrente</h3><p><a href="https://github.com/inematds/resultado-primeiro/blob/main/PLAYBOOK.md">Abra o playbook</a> para preparar, revisar e acompanhar as decisões em equipe.</p></article></div>
+  <div class="cartoes3"><article class="bloco"><h3>Explore os modelos</h3><p><a href="https://github.com/linnoff88-dev/arckhe-resultado-primeiro/blob/main/README.md#kit">Veja o kit completo</a> e o <a href="https://github.com/linnoff88-dev/arckhe-resultado-primeiro/blob/main/kit/checklist.md">checklist de revisão</a>.</p></article><article class="bloco"><h3>Monte um processo recorrente</h3><p><a href="https://github.com/linnoff88-dev/arckhe-resultado-primeiro/blob/main/PLAYBOOK.md">Abra o playbook</a> para preparar, revisar e acompanhar as decisões em equipe.</p></article></div>
 </div></section>
 
 <section id="video"><div class="wrap"><p class="rot">Vídeos</p><h2>Resultado Primeiro em ação</h2><p class="aviso">Áudio em português.</p>
@@ -387,9 +388,9 @@ Use apenas o material que eu autorizar. Entregue a abertura, um rascunho no form
   </div>
 </div></section>
 
-<section class="fecho"><div class="wrap"><h2>Qual decisão seu primeiro slide deveria destravar?</h2><p>O kit está grátis no inema.club, direto na internet.</p><div class="cta"><a class="btn" href="#comecar">Começar com a ficha</a></div></div></section>
+<section class="fecho"><div class="wrap"><h2>Qual decisão seu primeiro slide deveria destravar?</h2><p>O kit está grátis no arckhe, direto na internet.</p><div class="cta"><a class="btn" href="#comecar">Começar com a ficha</a></div></div></section>
 </main>
-<footer><div class="wrap"><nav aria-label="Links do projeto"><a class="inema" href="https://inema.club">INEMA.CLUB</a><a href="https://github.com/inematds/resultado-primeiro">Repositório</a><a href="https://github.com/inematds/resultado-primeiro/blob/main/README.md#roadmap">Roadmap</a><a href="https://github.com/inematds/resultado-primeiro/blob/main/PLAYBOOK.md">Playbook</a></nav><button class="tema" type="button" data-bright="Tema claro" data-dark="Tema escuro" id="tema">Tema claro</button></div></footer>
+<footer><div class="wrap"><nav aria-label="Links do projeto"><a class="arckhe" href="https://linnoff88-dev.github.io/arckhe-resultado-primeiro">ARCKHÉ AI</a><a href="https://github.com/linnoff88-dev/arckhe-resultado-primeiro">Repositório</a><a href="https://github.com/linnoff88-dev/arckhe-resultado-primeiro/blob/main/README.md#roadmap">Roadmap</a><a href="https://github.com/linnoff88-dev/arckhe-resultado-primeiro/blob/main/PLAYBOOK.md">Playbook</a></nav><button class="tema" type="button" data-bright="Tema claro" data-dark="Tema escuro" id="tema">Tema claro</button></div></footer>
 
 <script>
 const theme = document.getElementById('tema');

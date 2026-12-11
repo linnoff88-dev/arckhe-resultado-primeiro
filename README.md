@@ -1,6 +1,6 @@
 # Resultado Primeiro
 
-![Resultado Primeiro](guia/assets/banner.jpg)
+![Resultado Primeiro](capa/capa.png)
 
 [Português](README.md) · [English](README.en.md) · [Español](README.es.md) · [Guia](guia/)
 

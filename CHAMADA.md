@@ -6,4 +6,4 @@
 
 **Alternativas:** “Sua diretoria entende o resultado no primeiro slide.” · “Resultado Primeiro: transforme dados dispersos em um pedido claro.”
 
-**CTA:** Qual decisão seu primeiro slide deveria destravar? O kit está grátis no inema.club, direto na internet.
+**CTA:** Qual decisão seu primeiro slide deveria destravar? O kit está grátis no arckhe, direto na internet.
